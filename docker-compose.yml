@@ -1,0 +1,12 @@
+services:
+  flash-attn:
+    image: henryz92/flash-attn-blackwell:2.8.3-cu128-sm120
+    build: .
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    command: python /opt/test_flash_attn.py
