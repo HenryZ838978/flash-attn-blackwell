@@ -1,3 +1,5 @@
+> ✅ **Status: Done — archived on 2026-08-27.** Prebuilt wheels remain downloadable from Releases and are pinned to the torch/CUDA versions listed below. No new builds will be published.
+
 # Flash Attention for RTX 5090 / Blackwell (sm_120)
 
 Pre-built wheels and build scripts for [Flash Attention 2](https://github.com/Dao-AILab/flash-attention) on **NVIDIA RTX 50-series GPUs** (Blackwell / sm_120).
